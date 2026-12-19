@@ -1,0 +1,15 @@
+{
+  "name": "GlassChat",
+  "short_name": "GlassChat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e0f2fe",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns=%27http://w3.org viewBox=%270 0 100 100%27><rect width=%27100%27 height=%27100%27 rx=%2724%27 fill=%27%230ea5e9%27/><text x=%2750%27 y=%2768%27 font-size=%2755%27 text-anchor=%27middle%27>💬</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
